@@ -1,36 +1,28 @@
-## Hi there 👋
-
-<!--
-**KarinaMaharani/KarinaMaharani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <h1 align="center">Hi there, I'm Karina Maharani 👋</h1>
 <p align="center">
   Information Systems @ Universitas Indonesia • building products and research that serve communities
+</p>
+
+<p align="center">
+  <a href="https://karinamaharani.github.io/">
+    <img src="https://img.shields.io/badge/Visit_My_Personal_Website-%E2%86%92-2563EB?style=for-the-badge" alt="Visit my personal website" />
+  </a>
 </p>
 
 ---
 
 ### About Me
 
-I'm an Information Systems student from the Faculty of Computer Science at Universitas Indonesia (#1 University in Indonesia) who is passionate about how simulation & modelling approaches can be utilized to solve societal issues. For further details, check out my [personal website](https://karinamaharani.github.io/)!
+I'm an Information Systems student at the Faculty of Computer Science, Universitas Indonesia (#1 University in Indonesia). I'm passionate about how simulation and modelling approaches can be used to solve societal issues.
+
+🌐 **My full profile and experiences are on [my personal website](https://karinamaharani.github.io/).**
 
 ---
 
 ### Contact
 
-- Email: karinamaharani.mipa2023@gmail.com  
-- LinkedIn: [linkedin.com/in/karinamaharani-/](https://linkedin.com/in/karinamaharani-/)
-
----
+<p>
+  <a href="https://karinamaharani.github.io/"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/karinamaharani-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:karinamaharani.mipa2023@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
